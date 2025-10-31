@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HaruCoach</string>
+    <string name="title_home">홈</string>
+    <string name="title_notifications">마이페이지</string>
+</resources>
